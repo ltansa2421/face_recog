@@ -1,0 +1,27 @@
+train: dataset/train/images
+val: dataset/valid/images
+test: dataset/test/images
+
+nc: 22
+names: ['person',
+        'car',
+        'chair',
+        'bottle',
+        'pottedplant',
+        'bird', 
+        'dog',
+        'sofa',
+        'bicycle',
+        'horse',
+        'boat',
+        'motorbike',
+        'cat',
+        'tvmonitor',
+        'cow',
+        'sheep',
+        'aeroplane',
+        'train',
+        'diningtable',
+        'bus',
+        'fake_face',
+        'real_face']

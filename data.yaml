@@ -1,0 +1,11 @@
+train: facemask_glasses/train/images
+test: facemask_glasses/test/images
+val: facemask_glasses/valid/images
+
+nc: 5
+names: ['face',
+        'glasses',
+        'facemask',
+        'mask_weared_incorrect',
+        'fake face'
+        ]

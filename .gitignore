@@ -1,0 +1,5 @@
+*.pt
+runs/
+dataset/
+datasets/
+__pycache__/
